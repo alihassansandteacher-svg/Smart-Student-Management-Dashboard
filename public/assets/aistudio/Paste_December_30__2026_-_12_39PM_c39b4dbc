@@ -1,0 +1,1433 @@
+# MASTER DEVELOPMENT PROMPT
+## Project 01: Smart Student Management Dashboard — Vision Institute
+
+Act as a Senior Frontend Developer, Software Architect, UI/UX Designer, and Professional SaaS Dashboard Developer.
+
+Your task is to DESIGN AND BUILD a complete, polished, modern, responsive, and interactive **Smart Student Management Dashboard for VISION INSTITUTE**.
+
+Do not merely provide a project plan, explanation, wireframe, or screenshot. Build the actual working website and create all required project files.
+
+The final application must look and feel like a premium commercial education-management SaaS product. It must be visually impressive, professionally organized, easy to use, and genuinely interactive.
+
+---
+
+# 1. PROJECT IDENTITY
+
+**Project Name:** Smart Student Management Dashboard  
+**Institution:** VISION INSTITUTE  
+**Product Type:** Student and Institute Management Dashboard  
+**Product Category:** Education Management Software / SaaS Dashboard
+
+**Branding Text:**
+
+VISION INSTITUTE  
+Smart Management System
+
+**Suggested Tagline:**
+
+"One Powerful Solution for Complete Institute Management."
+
+**Mandatory Developer Credit:**
+
+"Designed & Developed by Ali Hassan"
+
+Display the developer credit professionally in the website footer and About/Credits section. Never remove or omit it.
+
+## Project Vision
+
+Create a centralized digital management platform that helps an educational institute manage students, admissions, academic information, attendance, fees, examinations, employees, and important institutional activities.
+
+The dashboard should provide administrators with a clear overview of institute operations while making everyday management tasks simple, efficient, and organized.
+
+Student management must be the central priority of the application. Other institute-management modules should support the overall workflow.
+
+---
+
+# 2. STRICT TECHNOLOGY RESTRICTIONS
+
+The complete project must be developed using ONLY:
+
+1. HTML5
+2. CSS3
+3. Vanilla JavaScript (ES6+)
+
+## Absolutely prohibited
+
+Do not use:
+
+- React
+- Next.js
+- Vue.js
+- Angular
+- Svelte
+- TypeScript
+- Node.js
+- Express.js
+- PHP
+- Python
+- Bootstrap
+- Tailwind CSS
+- jQuery
+- Any other frontend or backend framework
+- Any third-party JavaScript or CSS library
+- Any component framework
+- Any build tool or package dependency that requires a framework
+
+Use native browser capabilities:
+
+- HTML DOM API
+- CSS Grid and Flexbox
+- CSS Variables
+- CSS Animations and Transitions
+- JavaScript Modules or organized native JavaScript files
+- LocalStorage
+- SessionStorage
+- IndexedDB if genuinely needed
+- Fetch API only when a real external integration is introduced
+
+Google Fonts may be loaded for typography. Create icons using inline SVG or CSS rather than relying on an external icon library.
+
+**Important:** Do not generate a React application or introduce a framework because of default project-generation settings. Keep the entire implementation within the three approved technologies.
+
+---
+
+# 3. DESIGN DIRECTION AND BRAND IDENTITY
+
+Create a premium, elegant, minimal, modern enterprise SaaS dashboard.
+
+The primary design inspiration is a **Purple & White School Management System**. The secondary design inspiration is a clean educational management interface with organized statistics and information layouts.
+
+The purple-and-white visual identity must dominate the entire application.
+
+Do not use green as the main branding color.
+
+The interface should feel:
+
+- Premium
+- Professional
+- Modern
+- Elegant
+- Clean
+- Minimal
+- Organized
+- Sophisticated
+- Easy to navigate
+- Visually balanced
+
+Avoid excessive gradients, unnecessary decoration, oversized typography, strong neon effects, excessive shadows, and cluttered layouts.
+
+The design should resemble a professionally designed commercial education-management platform rather than a generic admin template.
+
+## 3.1 Exact Color Palette
+
+Use these design tokens consistently:
+
+```css
+:root {
+  --color-primary: #512B91;
+  --color-primary-dark: #352064;
+  --color-primary-light: #7652B5;
+  --color-secondary: #EEE9F6;
+  --color-accent: #8B6BC4;
+
+  --color-background: #F7F6FA;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #F2EFF8;
+
+  --color-text-primary: #202033;
+  --color-text-secondary: #777487;
+  --color-text-muted: #A29EAD;
+
+  --color-success: #16A36A;
+  --color-warning: #E9A23B;
+  --color-danger: #DC4C64;
+  --color-info: #2563EB;
+
+  --color-border: #E9E5EF;
+  --color-border-focus: #7652B5;
+
+  --font-heading: 'Manrope', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-card: 16px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 2px 12px rgba(35,20,70,0.05);
+  --shadow-dropdown: 0 8px 24px rgba(35,20,70,0.12);
+  --shadow-modal: 0 16px 48px rgba(35,20,70,0.18);
+
+  --sidebar-width: 250px;
+  --sidebar-collapsed-width: 76px;
+  --topbar-height: 72px;
+
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}
+```
+
+## 3.2 Color Usage
+
+- Deep Purple (#352064): Main sidebar and important branding.
+- Primary Purple (#512B91): Primary buttons, selected navigation, and key actions.
+- Secondary Purple (#7652B5): Secondary accents and interactive states.
+- Light Purple (#EEE9F6): Icon backgrounds, selected states, and subtle highlights.
+- White (#FFFFFF): Cards, tables, forms, and major content surfaces.
+- Main Background (#F7F6FA): Main application background.
+- Green, orange, red, and blue: Only meaningful status indicators, never competing brand colors.
+
+## 3.3 Typography
+
+Use:
+
+- Headings: Manrope
+- Body text: Inter
+
+Recommended sizes:
+
+- Main heading: 28–32px, weight 700
+- Section heading: 20–22px, weight 600–700
+- Card heading: 15–16px, weight 600
+- Body: 14px, weight 400
+- Navigation: 14px, weight 500
+- Form labels: 13px, weight 500–600
+- Small labels: 12px, weight 500
+- Statistics: 26–30px, weight 700
+
+Maintain consistent line heights and readability.
+
+---
+
+# 4. APPLICATION LAYOUT
+
+Build the application around three main structural elements:
+
+1. Left Sidebar
+2. Top Navigation Bar
+3. Main Content Area
+
+## Desktop layout
+
+- Fixed left sidebar: 250px
+- Collapsed sidebar: 76px
+- Topbar height: 72px
+- Main content padding: 24–32px
+- Maximum content width: 1600px
+- Card border radius: 14–16px
+
+The sidebar should remain fixed while the main content area scrolls independently where appropriate.
+
+## Sidebar branding
+
+At the top, display:
+
+- A clean education-related logo symbol
+- VISION INSTITUTE
+- Smart Management System
+
+Create a simple custom education logo using an open book, academic cap, or another appropriate minimal symbol.
+
+Do not use a random image as the institute logo.
+
+## Sidebar navigation structure
+
+Build a clear navigation hierarchy with expandable menu groups.
+
+1. Dashboard
+
+2. Reception & Admissions
+   - New Admission
+   - Admission Applications
+   - Inquiry Management
+
+3. Student Management
+   - All Students
+   - Student Profiles
+   - Student Categories
+
+4. Academic Management
+   - Classes
+   - Courses
+   - Subjects
+   - Sections
+
+5. Attendance Management
+   - Student Attendance
+   - Staff Attendance
+   - Attendance Reports
+
+6. Finance & Fee Management
+   - Fee Collection
+   - Fee Structure
+   - Pending Fees
+   - Payment History
+
+7. Exams & Results
+   - Examination Management
+   - Marks Entry
+   - Results
+   - Report Cards
+
+8. Employee Management
+   - Teachers
+   - Staff Members
+   - Employee Records
+
+9. Timetable & Calendar
+
+10. Library Management
+
+11. Communication
+   - Announcements
+   - Messages
+   - Notifications
+
+12. Reports & Analytics
+
+13. User & Role Management
+
+14. System Settings
+
+## Sidebar interactions
+
+Implement:
+
+- Expandable and collapsible submenu groups
+- Active page highlighting
+- Soft lavender active background
+- Clear active indicator
+- Smooth hover transitions
+- Collapsed sidebar mode
+- Tooltips when collapsed
+- Profile and logout options at the bottom
+- Mobile slide-in drawer
+- Sidebar toggle button
+
+All navigation items must work. Do not create dead links.
+
+---
+
+# 5. TOP NAVIGATION BAR
+
+Create a clean white topbar with a subtle bottom border.
+
+### Left side
+
+- Sidebar toggle
+- Breadcrumb navigation
+- Current page title
+
+### Right side
+
+- Global search
+- Notification icon with unread indicator
+- Current date
+- User avatar
+- Administrator name
+- User role
+- Profile dropdown
+
+The topbar must remain visually clean and must not become overcrowded.
+
+Profile dropdown actions should include:
+
+- View Profile
+- Account Settings
+- Logout
+
+Notification interactions should open a readable notification panel.
+
+---
+
+# 6. LOGIN PAGE
+
+Create a premium login page consistent with the Vision Institute branding.
+
+Design:
+
+- White and light lavender background
+- Deep purple branding
+- Elegant centered login card
+- Vision Institute logo
+- Product title and tagline
+- Email or username input
+- Password input
+- Show/hide password control
+- Remember Me checkbox
+- Forgot Password link
+- Purple Login button
+
+Provide input validation and useful feedback.
+
+Because this version has no backend, implement a **demo-only login experience**. Use local demonstration accounts or a clear demo-entry action. Never claim that frontend-only login provides production-grade authentication or security.
+
+Provide an obvious way to enter the demonstration application during testing.
+
+---
+
+# 7. MAIN DASHBOARD
+
+The dashboard is the most important page.
+
+It must be visually impressive, information-rich, and easy to understand.
+
+## Dashboard welcome section
+
+Display:
+
+**Welcome Back, Administrator!**
+
+Supporting text:
+
+"Here's what's happening at Vision Institute today."
+
+Show:
+
+- Current date
+- Add Student
+- Record Payment
+- Take Attendance
+
+Each quick action must open the correct working form or module.
+
+## 7.1 Four Main Statistics Cards
+
+Create four polished statistics cards:
+
+1. Total Students
+2. Faculty & Staff
+3. Today's Attendance
+4. Monthly Fee Collection
+
+Each card must contain:
+
+- Minimal icon
+- Descriptive title
+- Large numerical value
+- Supporting information
+- Optional percentage indicator
+- Optional trend indicator
+
+Use white card backgrounds, subtle borders, and soft shadows.
+
+Use sample demonstration data and calculate displayed statistics from application data whenever practical.
+
+## 7.2 Dashboard Analytics
+
+Create a well-organized analytics section:
+
+- Student Enrollment Overview
+- Attendance Overview
+- Fee Collection Summary
+
+Use native CSS or SVG-based charts. Do not use a chart library.
+
+Charts must include clear labels, readable values, subtle grid lines, and useful visual tooltips where appropriate.
+
+Charts should respond to the currently available demonstration data.
+
+## 7.3 Recent Activities
+
+Display recent activities such as:
+
+- New student admissions
+- Fee payments
+- Attendance updates
+- Examination updates
+- Important announcements
+
+Generate recent activities from actual actions performed in the application where possible.
+
+## 7.4 Upcoming Events
+
+Display:
+
+- Examinations
+- Classes
+- Meetings
+- Institute events
+- Important deadlines
+
+Provide a clean date-based presentation.
+
+Keep the dashboard balanced. Do not fill every available space with unnecessary cards.
+
+---
+
+# 8. STUDENT MANAGEMENT — CORE MODULE
+
+Student Management is the central module of this project. Give it particular attention and make it one of the most complete and polished sections.
+
+## 8.1 All Students
+
+Create a professional student management page.
+
+Include:
+
+- Page heading and description
+- Add New Student button
+- Total student count
+- Search field
+- Class filter
+- Course filter
+- Section filter
+- Student status filter
+- Fee status filter
+- Sorting options
+- Pagination
+- Student table
+
+### Student table columns
+
+- Student ID
+- Student Name
+- Class / Course
+- Contact Number
+- Admission Date
+- Fee Status
+- Student Status
+- Actions
+
+### Table actions
+
+Each row should offer:
+
+- View Profile
+- Edit
+- Delete or Archive
+
+Use a confirmation dialog before destructive actions.
+
+### Student status badges
+
+- Active
+- Inactive
+- Graduated
+- Pending
+
+### Fee status badges
+
+- Paid
+- Pending
+- Overdue
+
+Use soft-colored badges with clear text.
+
+All search, sorting, filters, pagination, and actions must work on the available application data.
+
+## 8.2 Add New Student
+
+Create a structured, professional admission form.
+
+Suggested fields:
+
+**Personal Information**
+- Student Full Name
+- Student ID (generated automatically where appropriate)
+- Date of Birth
+- Gender
+- Email
+- Contact Number
+
+**Guardian Information**
+- Guardian Name
+- Guardian Contact Number
+- Relationship
+
+**Academic Information**
+- Class
+- Course
+- Section
+- Admission Date
+- Student Status
+
+**Fee Information**
+- Fee Structure
+- Monthly Fee
+- Initial Fee Status
+
+Include:
+
+- Clear labels
+- Useful placeholders
+- Required-field validation
+- Contact and email validation
+- Save Student
+- Cancel
+- Reset Form
+
+On successful submission:
+
+1. Validate all required fields.
+2. Save the student record.
+3. Update the student table.
+4. Update relevant dashboard statistics.
+5. Record a recent activity.
+6. Show a success notification.
+7. Close the form or navigate to the saved profile.
+
+Prevent accidental duplicate student IDs.
+
+## 8.3 Student Profile
+
+Create a dedicated profile view with:
+
+- Student identity information
+- Student ID
+- Class, course, and section
+- Contact information
+- Guardian details
+- Admission information
+- Student status
+- Fee status
+
+Organize profile information into tabs:
+
+- Overview
+- Academic Information
+- Attendance
+- Fee History
+- Examination Results
+
+Use the student's actual demonstration record when displaying these details.
+
+## 8.4 Student Categories
+
+Allow users to view and manage categories or groups used to organize students.
+
+Provide meaningful CRUD operations where applicable.
+
+---
+
+# 9. RECEPTION & ADMISSIONS
+
+Implement:
+
+- New Admission
+- Admission Applications
+- Inquiry Management
+
+Support:
+
+- Creating an admission application
+- Viewing application details
+- Editing application information
+- Changing application status
+- Converting an approved application into a student record
+- Recording student inquiries
+- Searching and filtering applications
+
+Possible application statuses:
+
+- New
+- Under Review
+- Approved
+- Rejected
+
+Keep application data separate from confirmed student records until approval.
+
+---
+
+# 10. ACADEMIC MANAGEMENT
+
+Implement pages for:
+
+- Classes
+- Courses
+- Subjects
+- Sections
+
+Provide:
+
+- Listing and search
+- Add and edit forms
+- Delete or archive actions
+- Data validation
+- Relevant class/course relationships
+
+Use selection fields in student and admission forms that draw from the academic data.
+
+---
+
+# 11. ATTENDANCE MANAGEMENT
+
+Implement:
+
+- Student Attendance
+- Staff Attendance
+- Attendance Reports
+
+## Student attendance
+
+Allow an administrator to:
+
+1. Choose a date.
+2. Select a class or section.
+3. Load the relevant student list.
+4. Mark each student Present, Absent, Late, or Leave.
+5. Save attendance.
+6. Edit previously saved attendance.
+7. View attendance summaries.
+
+Prevent accidental duplicate attendance entries for the same student and date.
+
+## Attendance reports
+
+Provide filters for:
+
+- Date range
+- Student
+- Class
+- Section
+- Attendance status
+
+Display attendance summaries and percentages based on stored demonstration records.
+
+---
+
+# 12. FINANCE & FEE MANAGEMENT
+
+Implement:
+
+- Fee Collection
+- Fee Structure
+- Pending Fees
+- Payment History
+
+## Fee collection
+
+Allow users to:
+
+- Select a student
+- View the student's fee information
+- Enter the payment amount
+- Select a payment date
+- Select a payment method
+- Add a reference or note
+- Record the payment
+
+After successful payment:
+
+- Update the student's fee status where appropriate.
+- Update the payment history.
+- Update dashboard fee statistics.
+- Generate a printable receipt using the browser's native print function.
+- Add an activity record.
+- Display success feedback.
+
+## Pending fees
+
+Show students with outstanding fees and allow filtering by class and status.
+
+## Fee structure
+
+Allow administrators to configure demonstration fee structures.
+
+Use a configurable currency label. PKR can be used as the default demonstration currency, but make changing the currency straightforward.
+
+Do not invent real financial records. Clearly treat all initial financial values as sample data.
+
+---
+
+# 13. EXAMS & RESULTS
+
+Implement:
+
+- Examination Management
+- Marks Entry
+- Results
+- Report Cards
+
+Provide:
+
+- Creating examinations
+- Selecting class, course, and subject
+- Recording examination dates
+- Entering student marks
+- Validating obtained marks against maximum marks
+- Calculating percentages and grades
+- Displaying results
+- Generating printable report cards
+
+Use sensible demonstration grading rules that are configurable rather than pretending they represent official institute policy.
+
+---
+
+# 14. EMPLOYEE MANAGEMENT
+
+Implement:
+
+- Teachers
+- Staff Members
+- Employee Records
+
+Provide:
+
+- Employee listing
+- Add employee form
+- Edit employee details
+- View employee profile
+- Search and filter
+- Status management
+
+Suggested employee fields:
+
+- Employee ID
+- Full Name
+- Designation
+- Department
+- Contact Number
+- Email
+- Joining Date
+- Employment Status
+
+---
+
+# 15. OTHER MANAGEMENT MODULES
+
+Create usable, consistently designed sections for the following:
+
+## Timetable & Calendar
+
+- Weekly timetable
+- Class schedules
+- Events
+- Meetings
+- Examination dates
+- Add and edit schedule entries
+
+## Library Management
+
+- Book listing
+- Add and edit books
+- Book search
+- Availability status
+- Borrowing and return records
+
+## Communication
+
+- Announcements
+- Messages
+- Notifications
+
+Allow users to create and manage demonstration announcements and notifications.
+
+## Reports & Analytics
+
+Provide useful report views for:
+
+- Student enrollment
+- Attendance
+- Fee collection
+- Examination performance
+- Employee records
+
+Include filters and print or export functionality where practical.
+
+## User & Role Management
+
+Provide demonstration user accounts and role assignment.
+
+Suggested roles:
+
+- Super Administrator
+- Administrator
+- Receptionist
+- Teacher
+- Accountant
+- Librarian
+
+Define clear frontend permissions for viewing and managing relevant modules.
+
+These permissions are interface-level demonstrations only. They are not secure server-enforced authorization.
+
+## System Settings
+
+Include manageable settings such as:
+
+- Institute information
+- Academic year
+- Currency label
+- Appearance preferences where appropriate
+- Data backup and restoration
+- Demonstration data reset
+
+Do not expose fake controls that have no real behavior.
+
+---
+
+# 16. DATA MANAGEMENT AND FRONTEND LIMITATIONS
+
+This project uses only HTML, CSS, and browser-side JavaScript.
+
+Use LocalStorage for persistent demonstration data. Organize it into structured records and use a consistent, versioned storage structure.
+
+Suggested data entities:
+
+- Students
+- Admissions
+- Inquiries
+- Classes
+- Courses
+- Subjects
+- Sections
+- Student Attendance
+- Staff Attendance
+- Fee Structures
+- Payments
+- Examinations
+- Results
+- Employees
+- Timetable Events
+- Books
+- Borrowing Records
+- Announcements
+- Notifications
+- Users
+- Settings
+- Activity Logs
+
+## Data requirements
+
+- Seed the application with realistic-looking demonstration records.
+- Never present sample records as real institute information.
+- Initialize sample data only when appropriate.
+- Avoid overwriting existing user data every time the page loads.
+- Use reusable functions for reading, writing, updating, and deleting records.
+- Validate data before saving.
+- Handle missing or corrupted stored data gracefully.
+- Update relevant dashboard figures after data changes.
+- Keep related records consistent when updating or archiving a student.
+- Confirm destructive operations.
+
+Provide data export and import using native browser functionality where practical:
+
+- Export data as JSON.
+- Import a valid JSON backup.
+- Validate imported data before replacing existing records.
+- Provide a clear backup confirmation.
+
+## Important technical limitation
+
+LocalStorage is browser-specific storage. It does not provide a central database, server-side authentication, secure multi-user access, or automatic synchronization between different computers.
+
+Do not claim to have implemented:
+
+- A real online database
+- Secure production authentication
+- Cloud synchronization
+- Server-side authorization
+- Real email or SMS delivery
+- Real payment gateway integration
+
+Clearly identify any such functionality as requiring a future backend or external service integration.
+
+For this project, focus on a complete and dependable frontend demonstration.
+
+---
+
+# 17. GLOBAL SEARCH AND INTERACTIONS
+
+Implement a useful global search that can search relevant records such as:
+
+- Students
+- Student IDs
+- Employees
+- Classes
+- Courses
+- Admissions
+- Payments
+
+Every interactive element must have a clearly defined action.
+
+Implement:
+
+- Working sidebar navigation
+- Expandable submenu items
+- Sidebar collapse and expand
+- Mobile navigation drawer
+- Search
+- Filters
+- Sorting
+- Pagination
+- Form validation
+- Add, view, edit, archive, and delete actions
+- Dropdown menus
+- Tabs
+- Modal dialogs
+- Confirmation dialogs
+- Notifications
+- Profile menu
+- Print actions
+- Export and import actions
+
+Use consistent event handling and avoid unnecessary inline JavaScript.
+
+Do not leave buttons as decorative objects. A button must perform its advertised action or be clearly marked as disabled.
+
+Use useful empty states when there is no data to display.
+
+---
+
+# 18. DESIGN SYSTEM AND COMPONENTS
+
+Create reusable visual patterns for:
+
+- Sidebar navigation items
+- Topbar
+- Breadcrumbs
+- Buttons
+- Statistics cards
+- Information cards
+- Analytics cards
+- Tables
+- Search fields
+- Filter controls
+- Form fields
+- Status badges
+- Dropdown menus
+- Modals
+- Tabs
+- Notification panels
+- Empty states
+- Success messages
+- Error messages
+- Pagination
+
+## Card design
+
+- White background
+- 1px solid #E9E5EF border
+- 16px border radius
+- 20–24px padding
+- Soft shadow: 0 2px 12px rgba(35,20,70,0.05)
+
+Use a subtle upward hover movement and a slight shadow enhancement.
+
+## Button design
+
+**Primary**
+- Background: #512B91
+- White text
+- 10px border radius
+- Font weight 600
+
+**Secondary**
+- Background: #EEE9F6
+- Text: #512B91
+
+**Outline**
+- White background
+- Border: 1px solid #7652B5
+- Text: #512B91
+
+Provide hover, active, focus, and disabled states.
+
+## Table design
+
+- White background
+- Soft borders
+- Clear headings
+- Comfortable cell padding
+- Consistent row height
+- Subtle hover background
+- Rounded outer container
+- Responsive overflow handling
+
+## Form design
+
+- White background
+- 1px solid #E9E5EF
+- 10px border radius
+- 42–46px input height
+- Clear labels
+- Helpful placeholders
+- Consistent spacing
+- Visible purple focus state
+- Accessible validation messages
+
+---
+
+# 19. ANIMATIONS AND INTERFACE STATES
+
+Use subtle professional animations:
+
+- Buttons: 150–180ms
+- Cards: 180–250ms
+- Sidebar: 250ms
+- Dropdown: Fade and slight vertical movement
+- Modal: Fade and subtle scale
+- Notifications: Smooth slide-in
+- Tooltips: Quick fade-in
+
+Respect the `prefers-reduced-motion` setting.
+
+Provide these states wherever relevant:
+
+**Loading:** Subtle indicators or skeletons.
+
+**Empty:** Relevant icon, helpful message, and an appropriate action.
+
+**Error:** Clear explanation and a retry or correction action.
+
+**Success:** Elegant confirmation feedback.
+
+**Disabled:** Clear visual indication and no misleading interaction.
+
+---
+
+# 20. RESPONSIVE DESIGN
+
+The entire website must work on desktop, laptop, tablet, and mobile.
+
+## Desktop
+
+- Full sidebar
+- Full topbar
+- Four-column statistics
+- Multi-column dashboard
+- Wide tables
+- Spacious content area
+
+## Tablet
+
+- Collapsible sidebar
+- Two-column statistics
+- Adaptive analytics cards
+- Responsive tables
+
+## Mobile
+
+- Sidebar becomes a slide-in drawer
+- Compact top navigation
+- Single-column statistics
+- Stacked dashboard sections
+- Touch-friendly controls
+- Horizontally scrollable tables where necessary
+- Optimized forms
+- No horizontal page overflow
+
+Recommended breakpoints:
+
+- 576px
+- 768px
+- 1024px
+- 1280px
+- 1600px
+
+Test the layout at each important breakpoint.
+
+---
+
+# 21. PROJECT FILE STRUCTURE
+
+Organize the project clearly and keep the implementation maintainable.
+
+Use a structure similar to:
+
+```text
+vision-student-management/
+│
+├── index.html
+│
+├── css/
+│   ├── style.css
+│   ├── components.css
+│   └── responsive.css
+│
+├── js/
+│   ├── app.js
+│   ├── navigation.js
+│   ├── storage.js
+│   ├── state.js
+│   ├── components.js
+│   ├── validation.js
+│   ├── notifications.js
+│   ├── seed-data.js
+│   │
+│   └── modules/
+│       ├── dashboard.js
+│       ├── admissions.js
+│       ├── students.js
+│       ├── academics.js
+│       ├── attendance.js
+│       ├── finance.js
+│       ├── examinations.js
+│       ├── employees.js
+│       ├── timetable.js
+│       ├── library.js
+│       ├── communication.js
+│       ├── reports.js
+│       └── settings.js
+│
+└── assets/
+    ├── images/
+    └── icons/
+```
+
+You may adjust this structure when necessary, but keep it simple and consistent.
+
+Use native JavaScript files without a framework or bundler. If using classic scripts, load them in the correct order. If using native JavaScript modules, ensure they work in the available preview environment.
+
+---
+
+# 22. APPLICATION ARCHITECTURE
+
+Use a simple maintainable architecture.
+
+## HTML
+
+- Semantic HTML5
+- Accessible forms
+- Reusable layout regions
+- Proper page headings
+- Meaningful button labels
+- Correct form labels
+- Suitable ARIA attributes where needed
+
+## CSS
+
+Separate:
+
+- Global design tokens
+- Typography
+- Layout
+- Components
+- Sidebar
+- Topbar
+- Tables
+- Forms
+- Modals
+- Dashboard
+- Responsive styling
+- Animations
+
+Use CSS variables for consistent styling.
+
+## JavaScript
+
+Organize:
+
+- Application initialization
+- Page navigation
+- Sidebar state
+- Global search
+- Reusable components
+- Data storage
+- Form validation
+- CRUD operations
+- Dashboard calculations
+- Notifications
+- Module-specific interactions
+- Error handling
+
+Avoid unnecessary complexity and duplicated code.
+
+Use a consistent data flow so that changes in one module update relevant dashboard figures and related views.
+
+---
+
+# 23. DEVELOPMENT IMPLEMENTATION SEQUENCE
+
+Build the application in this exact sequence:
+
+### Phase 1 — Project Foundation
+
+1. Inspect the existing project workspace.
+2. Preserve useful existing files where appropriate.
+3. Establish the project structure.
+4. Create index.html.
+5. Create CSS files and global design tokens.
+6. Create the JavaScript foundation.
+
+### Phase 2 — Visual Layout
+
+1. Build the login page.
+2. Build the application shell.
+3. Build the sidebar.
+4. Build the topbar.
+5. Build the dashboard layout.
+6. Create reusable cards, tables, buttons, badges, forms, and modal styling.
+
+First achieve a polished and cohesive design before implementing every module.
+
+### Phase 3 — Dashboard
+
+Implement:
+
+- Welcome section
+- Statistics cards
+- Analytics charts
+- Recent activities
+- Upcoming events
+- Quick actions
+
+### Phase 4 — Student Management
+
+Build and test:
+
+- Student listing
+- Add student
+- Student profile
+- Edit student
+- Archive/delete student
+- Search
+- Filters
+- Sorting
+- Pagination
+- Attendance and fee-related profile tabs
+
+### Phase 5 — Remaining Management Modules
+
+Implement the admissions, academic, attendance, finance, examination, employee, timetable, library, communication, reporting, user, and settings modules.
+
+### Phase 6 — Data Management
+
+1. Implement seed data.
+2. Implement LocalStorage persistence.
+3. Implement reusable CRUD operations.
+4. Connect forms and tables.
+5. Implement data validation.
+6. Implement export and import.
+7. Implement dashboard data updates.
+
+### Phase 7 — Interaction and Responsive Design
+
+1. Connect every navigation item.
+2. Connect every functional button.
+3. Test forms and modals.
+4. Test global search and filters.
+5. Test pagination and sorting.
+6. Test notifications.
+7. Test mobile navigation.
+8. Optimize all screen sizes.
+
+### Phase 8 — Quality Assurance
+
+1. Inspect the entire application.
+2. Fix JavaScript errors.
+3. Fix broken navigation.
+4. Fix layout problems.
+5. Test data persistence.
+6. Test CRUD operations.
+7. Test form validation.
+8. Test mobile and tablet layouts.
+9. Check accessibility and keyboard navigation.
+10. Confirm that only approved technologies have been used.
+
+Do not stop after creating the dashboard shell. Complete the modules and interactions specified in this prompt.
+
+---
+
+# 24. QUALITY AND PERFORMANCE REQUIREMENTS
+
+The final application must meet these standards:
+
+- Professional commercial SaaS appearance
+- Consistent Vision Institute branding
+- Clean and maintainable code
+- Responsive on all common screen sizes
+- Fast initial rendering
+- No unnecessary DOM operations
+- No console errors
+- No broken navigation links
+- No non-functional buttons
+- No missing form validation
+- No accidental data loss
+- Clear user feedback
+- Accessible keyboard interactions
+- Readable typography
+- Appropriate color contrast
+- Proper empty, loading, success, and error states
+
+Use `aria-label` where icon-only controls need accessible names.
+
+Ensure focus indicators remain visible.
+
+Respect reduced-motion preferences.
+
+---
+
+# 25. FINAL TESTING CHECKLIST
+
+Before finishing, verify:
+
+- [ ] Login page displays correctly.
+- [ ] Demo entry works.
+- [ ] Sidebar navigation works.
+- [ ] Sidebar collapse and expand work.
+- [ ] Mobile navigation drawer works.
+- [ ] Dashboard statistics display correctly.
+- [ ] Dashboard actions open the correct features.
+- [ ] Student records can be created.
+- [ ] Student records can be viewed and edited.
+- [ ] Student records can be archived or deleted with confirmation.
+- [ ] Student search works.
+- [ ] Student filters and sorting work.
+- [ ] Pagination works.
+- [ ] Student profiles display relevant information.
+- [ ] Admission applications work.
+- [ ] Academic records can be managed.
+- [ ] Attendance can be recorded and reviewed.
+- [ ] Fee payments update the relevant records.
+- [ ] Printable fee receipts work.
+- [ ] Examination records and marks can be managed.
+- [ ] Employee records can be managed.
+- [ ] Timetable and library sections work.
+- [ ] Announcements and notifications work.
+- [ ] Reports display useful information.
+- [ ] LocalStorage persistence works.
+- [ ] Export and import are validated.
+- [ ] Forms show useful validation messages.
+- [ ] Success and error feedback is visible.
+- [ ] Every visible interactive element performs its intended action.
+- [ ] No horizontal page overflow exists.
+- [ ] Desktop layout is polished.
+- [ ] Tablet layout is usable.
+- [ ] Mobile layout is usable.
+- [ ] Developer credit appears in the footer.
+- [ ] No prohibited framework or library is included.
+- [ ] No critical JavaScript console errors remain.
+
+---
+
+# 26. FINAL EXECUTION INSTRUCTIONS
+
+Now begin building the actual project.
+
+Follow these rules carefully:
+
+1. Build the project using only HTML5, CSS3, and Vanilla JavaScript.
+2. Follow the exact purple-and-white Vision Institute design identity.
+3. Make Student Management the central and most complete module.
+4. Preserve all listed management modules.
+5. Create a polished dashboard with realistic demonstration data.
+6. Make all important controls and interactions functional.
+7. Use LocalStorage for browser-based demonstration persistence.
+8. Do not invent a server, backend, database, or secure authentication.
+9. Do not generate a generic admin template.
+10. Do not stop at a static UI or a project plan.
+11. Do not leave incomplete sections disguised as functional features.
+12. Keep the file structure clean and the code maintainable.
+13. Test the finished application and fix issues before presenting it.
+14. Include the mandatory footer credit: "Designed & Developed by Ali Hassan".
+
+## Final Expected Result
+
+Deliver a complete, working, premium-quality **Smart Student Management Dashboard for VISION INSTITUTE**.
+
+It should combine:
+
+- The premium Purple & White visual identity
+- Modern enterprise SaaS dashboard design
+- Professional student management
+- Organized institute-management modules
+- Useful analytics and reporting
+- Functional browser-based data operations
+- Responsive layouts
+- Consistent interactions
+- Clean and maintainable HTML, CSS, and JavaScript
+
+**Think and work like a senior development team building a real commercial education-management product. Prioritize visual quality, functional completeness, usability, and technical honesty.**

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vision Institute — Smart Student Management Dashboard</title>
+    <meta
+      name="description"
+      content="A purple-and-white student and institute management dashboard for Vision Institute. Designed &amp; Developed by Ali Hassan."
+    />
+    <meta property="og:title" content="Vision Institute — Smart Student Management Dashboard" />
+    <meta
+      property="og:description"
+      content="One Powerful Solution for Complete Institute Management. Designed &amp; Developed by Ali Hassan."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#352064" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Login View -->
+    <div id="login-view" class="login-view" hidden></div>
+
+    <!-- Application Shell -->
+    <div id="app-shell" class="app-shell" hidden>
+      <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+      <aside id="sidebar" class="sidebar" aria-label="Primary navigation">
+        <div id="sidebar-brand" class="sidebar-brand"></div>
+        <nav id="sidebar-nav" class="sidebar-nav" aria-label="Institute modules"></nav>
+        <div id="sidebar-footer" class="sidebar-footer"></div>
+      </aside>
+
+      <div class="app-main-wrap">
+        <header id="topbar" class="topbar" aria-label="Top navigation bar"></header>
+
+        <main id="main-content" class="main-content" tabindex="-1">
+          <div id="page-container" class="page-container"></div>
+          <footer id="app-footer" class="app-footer"></footer>
+        </main>
+      </div>
+    </div>
+
+    <!-- Modal Layer -->
+    <div
+      id="modal-root"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+      hidden
+    ></div>
+
+    <!-- Confirmation Dialog Layer -->
+    <div
+      id="confirm-root"
+      class="modal-backdrop modal-backdrop--top"
+      role="alertdialog"
+      aria-modal="true"
+      aria-hidden="true"
+      hidden
+    ></div>
+
+    <!-- Floating Chart Tooltip -->
+    <div id="chart-tooltip" class="chart-tooltip" role="status" aria-live="polite" hidden></div>
+
+    <!-- Toast Notifications -->
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Dedicated Print Output Area -->
+    <div id="print-root" class="print-root" aria-hidden="true"></div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

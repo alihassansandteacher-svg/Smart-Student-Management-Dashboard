@@ -1,0 +1,8 @@
+{
+  "name": "Vision Institute — Smart Student Management Dashboard",
+  "description": "A purple-and-white student and institute management dashboard built with HTML5, CSS3, and Vanilla JavaScript for Vision Institute. Designed & Developed by Ali Hassan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
